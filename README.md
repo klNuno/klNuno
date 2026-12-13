@@ -30,6 +30,7 @@ Studio: [MTSU](https://mtsu.dev).
 **Decompilations**
 - [lsd-decomp](https://github.com/klNuno/lsd-decomp) - Matching decompilation of LSD: Dream Emulator (PS1)
 - [germs-decomp](https://github.com/klNuno/germs-decomp) - Matching decompilation of Germs: Nerawareta Machi (PS1)
+- [bokunatsu-decomp](https://github.com/klNuno/bokunatsu-decomp) - Matching decompilation of Boku no Natsuyasumi (PS1)
 - [pk-decomp](https://github.com/klNuno/pk-decomp) - Matching decompilation of PK: Out of the Shadows (PS2)
 - [patapon-decomp](https://github.com/klNuno/patapon-decomp) - Matching decompilation of Patapon (PSP)
 
