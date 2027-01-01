@@ -17,7 +17,6 @@ Studio: [MTSU](https://mtsu.dev).
 **AI**
 - [fastpick](https://github.com/mtsu-dev/fastpick) - Pick your coding agent, provider and model from the terminal (+ a roulette if you cannot decide).
 - [fast-mcp-ssh](https://github.com/klNuno/fast-mcp-ssh) - SSH for AI agents: commands, file copies and long jobs in one Rust binary.
-- [B.O.T.S](https://github.com/Skollheim/bots) - Desktop robots that follow your Boite agents, handle requests and run scheduled missions.
 
 **Desktop and gaming**
 - [Windows Bagarre](https://github.com/klNuno/windows-bagarre) - Debloat and tune a fresh Windows 11 install for gaming.
